@@ -34,4 +34,10 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
   * Een Lighthouse test
   * En tot slot een handmatige test
 
-## 2.Samenwerken
+## 2. Samenwerken
+* Tijdens de samenwerking moeten de volgende dingen goed benoemd worden. 
+  * Doelen
+  * Het samenwerkende proces
+  * En de afspraken. Denk hierbij aan de conventies maar ook de afspraken onderling. Kijk bijvoorbeeld naar het project bord. 
+
+* Issues van vorige sprints zien als feedback en die analyseren in opkomende sprints
