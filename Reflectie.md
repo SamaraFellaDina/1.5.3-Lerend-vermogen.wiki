@@ -15,6 +15,13 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
  * Daarbij ook niet de verantwoordelijkheid voelen. 
 
 # Waarop heb ik gereflecteerd en neem ik mee voor opkomende sprints?
+
+## Algemeen
+* Probeer meer te focussen in coderen en zorg dat je daar meer tijd in stopt.
+* Minder leiding nemen en anderen meer motiveren om dit op te pakken
+ * Daarbij ook niet de verantwoordelijkheid voelen. 
+
+
 ## 1. Methodisch handelen
 * De volgende keer wil een meer volledige development-lifecycle creeeren. Hier wordt er voornamelijk gesproken over de eerste fases in de developent lifecylce. Dingen als analyseren, ontwerpen worden veel genoemd. Alleen moeten dingen als testen, bouwen en integreren nog meer voorkomen en uitgebreider worden behandeld. 
   * Kort samengevat: Meer verdiepen in de rest van de development lifecycle. Dus meer testen, bouwen integreren en meer. 
@@ -26,3 +33,5 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
   * Doe een contrast check
   * Een Lighthouse test
   * En tot slot een handmatige test
+
+## 2.Samenwerken
