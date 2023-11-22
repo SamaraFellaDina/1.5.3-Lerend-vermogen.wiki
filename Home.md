@@ -10,11 +10,11 @@ Voor deze periode heb ik allemaal bewijstlast aangeleverd die voor 12 indicatore
 ## Indicatoren voor deze midterm
 Hieronder kan je alle onderdelen te zien van deze perioden. Wanneer je erop klikt wordt je naar de feedback van de indicatoren gestuurd.
 
-[1. Methodisch handelen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/1.-Methodisch-handelen)
-[2. Samenwerken](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/2.-Samenwerken)
-[3. Communiceren](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/3.-Communiceren)
-[4. Probleemoplossend vermogen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/4.-Probleemoplossend-vermogen)
-[5. Lerend vermogen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/5.-Lerend-vermogen)
+* [1. Methodisch handelen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/1.-Methodisch-handelen)
+* [2. Samenwerken](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/2.-Samenwerken)
+* [3. Communiceren](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/3.-Communiceren)
+* [4. Probleemoplossend vermogen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/4.-Probleemoplossend-vermogen)
+* [5. Lerend vermogen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/5.-Lerend-vermogen)
 
 
 # Welke feedback heb je ontvangen voor de indicator?
