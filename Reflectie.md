@@ -10,7 +10,7 @@ Voor deze periode heb ik allemaal bewijstlast aangeleverd die voor 12 indicatore
 ## Indicatoren voor deze midterm
 Hieronder kan je alle indicatoren zien van deze perioden. Wanneer je erop klikt wordt je naar de feedback van de indicator gestuurd.
 
-* [**1.1** Volgt binnen projecten de aangeboden fasering van de development-lifecycle.]()
+* [**1.1** Volgt binnen projecten de aangeboden fasering van de development-lifecycle.](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/Reflectie#11-volgt-binnen-projecten-de-aangeboden-fasering-van-de-development-lifecycle)
 * [**1.2** Past aangeboden principes en conventies op het gebied van frontend design en development.]()
 * [**1.3** Realiseert een oplossing voor een opdrachtgever en de eindgebruikers.]()
 * [**2.1** Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.]()
