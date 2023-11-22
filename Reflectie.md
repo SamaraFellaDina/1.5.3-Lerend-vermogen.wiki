@@ -43,19 +43,9 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
 ## Feedback per indicator
 Er is per idicator gekeken naar de bewijstlast, waarna er ook vragen zijn gesteld. Tot slot wordt er bepaald op welk niveau je zit, en wat voor feedback bij jou past. 
 
-## 1. Methodisch handelen
 
 
 
-### 1.2.1 Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
-
-### 1.2.2 Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
 
 
 ### 1.3.2 Kan binnen de squad ontwerpkeuzes, eigen ideeën en producten begrijpelijk verwoorden.
