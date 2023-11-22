@@ -54,5 +54,7 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
 * meer verdiepen in secties en eigenlijk verdiepen in css
 
 ## 5. Lerend vermogen
+* Het analyseren van artikelen, video's en workshops. 
+
 
 
