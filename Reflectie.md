@@ -49,6 +49,9 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
   * Vond je dat de presentatie goed verliep?
 
 ## 4. Probleemoplossend vermogen
+* De basisonderdelen van css beter kunnen begrijpen en deze kunnen invoegen in een breakdownschets.
+* georganiseerder werken in css
+* meer verdiepen in secties en eigenlijk verdiepen in css
 
 ## 5. Lerend vermogen
 
