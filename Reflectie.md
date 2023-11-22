@@ -49,18 +49,6 @@ Er is per idicator gekeken naar de bewijstlast, waarna er ook vragen zijn gestel
 
 
 
-### 1.4.1 Analyseert een vraag en volgt de aangeboden oplossingsrichting.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
-### 1.4.2 Schetst om gedachten en processen te verkennen.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
-### 1.4.3 Bedenkt en implementeert eenvoudige frontend code en gebruikt daarbij de fundamentele principes van het web.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
 
 ### 1.5.1 Benoemt behandelde internationale ontwikkelingen in het vakgebied.
 #### De feedback
