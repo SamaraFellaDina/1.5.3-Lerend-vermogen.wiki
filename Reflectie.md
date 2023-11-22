@@ -41,3 +41,15 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
   * En de afspraken. Denk hierbij aan de conventies maar ook de afspraken onderling. Kijk bijvoorbeeld naar het project bord. 
 
 * Issues van vorige sprints zien als feedback en die analyseren in opkomende sprints
+
+## 3. Communiceren
+* Dieper ingaan op het presenteren.
+  * Wat heb je gepresenteerd?
+  * Wat voor opmerkingen hadden kijkers en wat was hun algemene impressie? 
+  * Vond je dat de presentatie goed verliep?
+
+## 4. Probleemoplossend vermogen
+
+## 5. Lerend vermogen
+
+
