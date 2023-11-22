@@ -40,6 +40,13 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
 * Minder leiding nemen en anderen meer motiveren om dit op te pakken
  * Daarbij ook niet de verantwoordelijkheid voelen. 
 
+## Feedback per indicator
+Er is per idicator gekeken naar de bewijstlast, waarna er ook vragen zijn gesteld. Tot slot wordt er bepaald op welk niveau je zit, en wat voor feedback bij jou past. 
 
+### 1. Methodisch handelen
+#### 1.1 Volgt binnen projecten de aangeboden fasering van de development-lifecycle
+##### De feedback
+`Vraag: Hoe heb je deze manier gebruikt bij S2/3?`
+De briefing is eigenlijk analyseren, verzamelen wat je gaat doen, daarna ontwerpen, bouwen, integreren en laten zien.. Sprint review, er waren vier user-stories... Een van de vier user-stories kwam nog niet genoeg naar voren. Jullie waren begonnen met bouwen, dat collaboratieve, dat kwam nog niet voor bij Funda, samen lijsten, dat was nog niet goed genoeg verwerkt. De knoppen waren er al maar nog niet werkend. Je had het <hr> element gebruikt en dat is oud... Bij de volgende sprint vooral a11y, contrast checks uitgevoerd en dat was nog niet zo goed... plannen voor de volgende ronde gemaakt, op bepaalde punten afhandelen etc., verdiept op het onderwerp.
 
 
