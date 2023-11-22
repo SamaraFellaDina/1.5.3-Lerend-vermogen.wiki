@@ -44,29 +44,7 @@ _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer een
 Er is per idicator gekeken naar de bewijstlast, waarna er ook vragen zijn gesteld. Tot slot wordt er bepaald op welk niveau je zit, en wat voor feedback bij jou past. 
 
 ## 1. Methodisch handelen
-### 1.1 Volgt binnen projecten de aangeboden fasering van de development-lifecycle
-#### De feedback
-**Vraag: Hoe heb je deze manier gebruikt bij S2/3?**
-De briefing is eigenlijk analyseren, verzamelen wat je gaat doen, daarna ontwerpen, bouwen, integreren en laten zien.. Sprint review, er waren vier user-stories... Een van de vier user-stories kwam nog niet genoeg naar voren. Jullie waren begonnen met bouwen, dat collaboratieve, dat kwam nog niet voor bij Funda, samen lijsten, dat was nog niet goed genoeg verwerkt. De knoppen waren er al maar nog niet werkend. Je had het `<hr>` element gebruikt en dat is oud... Bij de volgende sprint vooral a11y, contrast checks uitgevoerd en dat was nog niet zo goed... plannen voor de volgende ronde gemaakt, op bepaalde punten afhandelen etc., verdiept op het onderwerp.
 
-##### Wat valt je op?
-* Er kan goed worden vernoemd wat er is gedaan bij de bewijslast van deze indicator
-* Er worden verschillende voorbeelden gegeven.
-
-##### Wat zou je anders willen doen? 
-* De volgende keer wil een meer volledige development-lifecycle creeeren. Hier wordt er voornamelijk gesproken over de eerste fases in de developent lifecylce. Dingen als analyseren, ontwerpen worden veel genoemd. Alleen moeten dingen als testen, bouwen en integreren nog meer voorkomen en uitgebreider worden behandeld. 
-  * Kort samengevat: Meer verdiepen in de rest van de development lifecycle. Dus meer testen, bouwen integreren en meer. 
-
-
-### 1.1.2 Past aangeboden principes en conventies op het gebied van frontend design en development.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
-
-### 1.1.3 Realiseert een oplossing voor een opdrachtgever en de eindgebruikers.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
 
 
 ### 1.2.1 Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
