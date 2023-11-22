@@ -34,5 +34,12 @@ _“Goed gedaan! Ga zo door..._
 _Samenwerken doe je supergoed! Probeer net zo goed te worden in code en zorg dat je daar tijd voor vrij maakt._
 _Geef teamgenoten ruimte om te leren hoe ze zich moeten organiseren! Probeer eens niet de lead te nemen en anderen hierin te adviseren/ coachen.”_
 
+### Wat wordt hier eigenlijk gezegd?
+* Het samenwerken gaat al heel erg goed.
+* Probeer meer te focussen in coderen en zorg dat je daar meer tijd in stopt.
+* Minder leiding nemen en anderen meer motiveren om dit op te pakken
+ * Daarbij ook niet de verantwoordelijkheid voelen. 
+
+
 
 
