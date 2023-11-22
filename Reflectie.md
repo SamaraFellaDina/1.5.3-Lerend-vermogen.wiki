@@ -6,6 +6,8 @@ Voor semester 1 heb ik een midterm assessment gevolgd, waarbij feedback wordt ge
 Voor deze periode heb ik allemaal bewijstlast aangeleverd die voor 12 indicatoren gelden. Het gaat dan over de volgende Indicatoren
 
 ## Indicatoren voor deze midterm
+Hieronder kan je alle indicatoren zien van deze perioden. Wanneer je erop klikt wordt je naar de feedback van de indicator gestuurd.
+
 * **1.1** Volgt binnen projecten de aangeboden fasering van de development-lifecycle.
 * **1.2** Past aangeboden principes en conventies op het gebied van frontend design en development.
 * **1.3** Realiseert een oplossing voor een opdrachtgever en de eindgebruikers.
