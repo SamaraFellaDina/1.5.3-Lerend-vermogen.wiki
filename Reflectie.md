@@ -48,15 +48,6 @@ Er is per idicator gekeken naar de bewijstlast, waarna er ook vragen zijn gestel
 
 
 
-### 1.3.2 Kan binnen de squad ontwerpkeuzes, eigen ideeën en producten begrijpelijk verwoorden.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
-
-### 1.3.3 Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
-#### De feedback
-##### Wat valt je op?
-##### Wat zou je anders willen doen? 
 
 ### 1.4.1 Analyseert een vraag en volgt de aangeboden oplossingsrichting.
 #### De feedback
