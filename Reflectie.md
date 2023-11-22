@@ -8,15 +8,15 @@ Voor deze periode heb ik allemaal bewijstlast aangeleverd die voor 12 indicatore
 ## Indicatoren voor deze midterm
 Hieronder kan je alle indicatoren zien van deze perioden. Wanneer je erop klikt wordt je naar de feedback van de indicator gestuurd.
 
-* **1.1** Volgt binnen projecten de aangeboden fasering van de development-lifecycle.
-* **1.2** Past aangeboden principes en conventies op het gebied van frontend design en development.
-* **1.3** Realiseert een oplossing voor een opdrachtgever en de eindgebruikers.
-* **2.1** Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
-* **2.2** Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
-* **3.2** Kan binnen de squad ontwerpkeuzes, eigen ideeën en producten begrijpelijk verwoorden.
-* **3.3** Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
-* **4.1** Analyseert een vraag en volgt de aangeboden oplossingsrichting.
-* **4.2** Schetst om gedachten en processen te verkennen.
-* **4.3** Bedenkt en implementeert eenvoudige frontend code en gebruikt daarbij de fundamentele principes van het web.
-* **5.1** Benoemt behandelde internationale ontwikkelingen in het vakgebied.
-* **5.3** Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen.
+* [**1.1** Volgt binnen projecten de aangeboden fasering van de development-lifecycle.]
+* [**1.2** Past aangeboden principes en conventies op het gebied van frontend design en development.]
+* [**1.3** Realiseert een oplossing voor een opdrachtgever en de eindgebruikers.]
+* [**2.1** Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.]
+* [**2.2** Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.]
+* [**3.2** Kan binnen de squad ontwerpkeuzes, eigen ideeën en producten begrijpelijk verwoorden.]
+* [**3.3** Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.]
+* [**4.1** Analyseert een vraag en volgt de aangeboden oplossingsrichting.]
+* [**4.2** Schetst om gedachten en processen te verkennen.]
+* [**4.3** Bedenkt en implementeert eenvoudige frontend code en gebruikt daarbij de fundamentele principes van het web.]
+* [**5.1** Benoemt behandelde internationale ontwikkelingen in het vakgebied.]
+* [**5.3** Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen.]
