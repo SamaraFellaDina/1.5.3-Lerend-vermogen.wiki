@@ -57,3 +57,58 @@ De briefing is eigenlijk analyseren, verzamelen wat je gaat doen, daarna ontwerp
 * De volgende keer wil een meer volledige development-lifecycle creeeren. Hier wordt er voornamelijk gesproken over de eerste fases in de developent lifecylce. Dingen als analyseren, ontwerpen worden veel genoemd. Alleen moeten dingen als testen, bouwen en integreren nog meer voorkomen en uitgebreider worden behandeld. 
   * Kort samengevat: Meer verdiepen in de rest van de development lifecycle. Dus meer testen, bouwen integreren en meer. 
 
+
+### 1.1.2 Past aangeboden principes en conventies op het gebied van frontend design en development.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+### 1.1.3 Realiseert een oplossing voor een opdrachtgever en de eindgebruikers.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+
+### 1.2.1 Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+### 1.2.2 Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+
+### 1.3.2 Kan binnen de squad ontwerpkeuzes, eigen ideeën en producten begrijpelijk verwoorden.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+### 1.3.3 Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+### 1.4.1 Analyseert een vraag en volgt de aangeboden oplossingsrichting.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+### 1.4.2 Schetst om gedachten en processen te verkennen.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+### 1.4.3 Bedenkt en implementeert eenvoudige frontend code en gebruikt daarbij de fundamentele principes van het web.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
+### 1.5.1 Benoemt behandelde internationale ontwikkelingen in het vakgebied.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+### 1.5.3 Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen.
+#### De feedback
+##### Wat valt je op?
+##### Wat zou je anders willen doen? 
+
