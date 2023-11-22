@@ -4,10 +4,9 @@ Voor semester 1 heb ik een midterm assessment gevolgd, waarbij feedback wordt ge
 2. The Client
 3. All Human
 
-Voor deze periode heb ik allemaal bewijstlast aangeleverd die voor 12 indicatoren gelden. Het gaat dan over de volgende Indicatoren
+Voor deze periode heb ik allemaal bewijstlast aangeleverd die voor 12 indicatoren gelden. In deze wiki ga in onder andere benoemen welke feedback ik heb ontvangen, maar ook wat ik de aankomende periodes met de feedback ga doen.
 
-
-## Indicatoren voor deze midterm
+## onderdelen voor deze midterm
 Hieronder kan je alle onderdelen te zien van deze perioden. Wanneer je erop klikt wordt je naar de feedback van de indicatoren gestuurd.
 
 * [1. Methodisch handelen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/1.-Methodisch-handelen)
@@ -17,10 +16,7 @@ Hieronder kan je alle onderdelen te zien van deze perioden. Wanneer je erop klik
 * [5. Lerend vermogen](https://github.com/SamaraFellaDina/1.5.3-Lerend-vermogen/wiki/5.-Lerend-vermogen)
 
 
-# Welke feedback heb je ontvangen voor de indicator?
-Na een bespreking te hebben gehad over mijn bewijstlast voor de indicatoren, hebben we ook verder gekeken dan alleen de bewijstlast. Er worden namelijk verder ook vragen gesteld aan mij wat betreft de indicator.
-
-## Algemene feedback
+# Algemene feedback
 Er werd ook algemene feedback gegeven over mijn gehele werk
 
 ### De feedback
